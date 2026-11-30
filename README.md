@@ -12,7 +12,7 @@ This code is the result of doing the Falcon Foundry [Create a Threat Hunting Das
 
 ## Prerequisites
 
-- Falcon Insight XDR or Falcon Prevent. The base [execution entitlement tier](https://docs.crowdstrike.com/access?ft:originId=oe5fed33) includes 10,000 action executions a month and 1 GB of collection storage.
+- Falcon Insight XDR, Falcon Next-Gen SIEM, or Falcon Foundry. The base [execution entitlement tier](https://docs.crowdstrike.com/access?ft:originId=oe5fed33) includes 10,000 action executions a month and 1 GB of collection storage.
 
 ## Getting Started
 
